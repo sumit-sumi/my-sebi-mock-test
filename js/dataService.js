@@ -22,6 +22,7 @@
     const url = (saved && saved.url) || (window.SEBI_CONFIG && window.SEBI_CONFIG.SUPABASE_URL) || '';
     const anonKey = (saved && saved.anonKey) || (window.SEBI_CONFIG && window.SEBI_CONFIG.SUPABASE_ANON_KEY) || '';
 
+    // Auto-clear local active user demo flag? No, only used when Supabase is unset.
     if (url && anonKey && window.supabase && window.supabase.createClient) {
       try {
         supabaseClient = window.supabase.createClient(url.trim(), anonKey.trim());
