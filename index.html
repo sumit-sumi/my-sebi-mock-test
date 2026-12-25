@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My SEBI Mock Test</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              50: '#eef2f8',
+              100: '#d5dfee',
+              600: '#1e3a5f',
+              700: '#152c4a',
+              800: '#0f2137',
+              900: '#0a1626',
+              950: '#060e1a',
+            },
+            saffron: {
+              400: '#fb923c',
+              500: '#f97316',
+              600: '#ea580c',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="./styles.css?v=4" />
+
+  <!-- React 18 & Babel -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- Supabase JS Client -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- PDF.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script>
+    if (window.pdfjsLib) {
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc =
+        'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    }
+  </script>
+
+  <!-- Tesseract.js (OCR fallback for scanned PDFs) -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+  <!-- Chart.js (Performance Graphs) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased min-h-screen">
+  <div id="root">
+    <div style="display:flex;align-items:center;justify-content:center;min-height:100vh;font-family:system-ui,sans-serif;color:#152c4a;font-size:16px;">
+      Loading My SEBI Mock Test...
+    </div>
+  </div>
+
+  <!-- Core Modules (plain JS) -->
+  <script src="./js/config.js?v=4"></script>
+  <script src="./js/db.js?v=4"></script>
+  <script src="./js/dataService.js?v=4"></script>
+  <script src="./js/pdfParser.js?v=4"></script>
+
+  <!-- React Components (JSX transpiled by Babel) -->
+  <script type="text/babel" src="./js/components/Icons.js?v=4"></script>
+  <script type="text/babel" src="./js/components/QuestionText.js?v=4"></script>
+  <script type="text/babel" src="./js/components/AuthView.js?v=4"></script>
+  <script type="text/babel" src="./js/components/HomeView.js?v=4"></script>
+  <script type="text/babel" src="./js/components/LibraryView.js?v=5"></script>
+  <script type="text/babel" src="./js/components/MockTestsView.js?v=4"></script>
+  <script type="text/babel" src="./js/components/LeaderboardView.js?v=4"></script>
+  <script type="text/babel" src="./js/components/UploadPdfView.js?v=4"></script>
+  <script type="text/babel" src="./js/components/CreateMockView.js?v=4"></script>
+  <script type="text/babel" src="./js/components/ExamView.js?v=4"></script>
+  <script type="text/babel" src="./js/components/ResultView.js?v=4"></script>
+  <script type="text/babel" src="./js/components/HistoryView.js?v=4"></script>
+  <script type="text/babel" src="./js/components/PerformanceView.js?v=4"></script>
+  <script type="text/babel" src="./js/components/SettingsModal.js?v=4"></script>
+  <script type="text/babel" src="./js/app.js?v=4"></script>
+</body>
+</html>
